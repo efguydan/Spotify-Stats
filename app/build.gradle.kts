@@ -64,7 +64,7 @@ kapt {
 
 dependencies {
     // AndroidX
-    implementation("androidx.core:core-ktx:1.17.0")
+    implementation("androidx.core:core-ktx:1.20.0")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.10.0")
     implementation("androidx.startup:startup-runtime:1.2.0")
     implementation("androidx.browser:browser:1.9.0")
